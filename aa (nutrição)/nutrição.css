@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: space-between; /* logo esquerda, menu direita */
+    align-items: center;
+    padding: 0 40px;
+    background-color: #1e9aa7;
+    position: relative; /* IMPORTANTE para centralizar a busca */
+}
+
+/* CABEÇALHO / LOGO */
+.Cabecalho {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;  /* centraliza horizontalmente */
+
+}
+
+.Cabecalho img {
+    max-height: 80%;
+    object-fit: contain;    
+}
+
+/* MENU */
+.menu {
+    margin-right: 40px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #d1f3f6;
+}
+
+.search-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.search-box {
+    width: 700px;
+    height: 40px;
+    border-radius: 20px;
+    border: 2px solid #d1f3f6;
+    outline: none;
+    padding: 0 15px;
+}
+
+h3{
+    text-align: center;
+    color: #d1f3f6;
+}
+
+footer{ 
+    margin-top: auto;
+    width: 100%;
+    padding: 10px;
+    background-color: #1e9aa7;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    text-align: center;
+    color: #d1f3f6;
+}
+.card{
+        width: 270px;
+    height: 500px;
+
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+
+    transition: 0.2s;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    
+
+}
+.card-text {
+    position: absolute;
+    bottom: 0;
+
+    width: 100%;
+    padding: 6px;
+
+    background: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    font-weight: bold;
+}
+.card img {
+    width: 80%;
+    height: 65%;
+    display: flex;
+    justify-self: center;
+    align-self: start;
+
+    object-fit: cover;
+    position: absolute;
+}
+.container-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    justify-content: space-around;
+}
+.card:hover{
+    transform: scale(1.10);
+}
+.container-2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    justify-content: space-around;
+}
+.container-1, .container-2 {
+    display: flex;
+    justify-content: space-around; /* Distribui os cards na horizontal */
+    align-items: center;
+    height: auto;      /* MUDOU AQUI: O container agora só ocupa o tamanho do card */
+    padding: 40px 0;   /* Dá um respiro em cima e embaixo */
+}
+.button.compra {
+    width: 150px;       /* Largura que você desejar */
+    height: 40px;      /* Altura que você desejar */
+    font-size: 16px;
+    background-color: #1e9aa7; /* Cor de fundo */
+    color: white;
+    border: none;      /* Remove a borda padrão chata */
+    border-radius: 5px; /* Deixa os cantos arredondados */
+    cursor: pointer;   /* Faz o mouse virar a mãozinha */
+    transition: 0.3s;
+}
+.button.compra:hover {
+    background-color: #147a85; /* Efeito ao passar o mouse */
+}
+/* Container que agrupa os links */
+/* Container principal (opcional, para centralizar na página) */
+.busca-container {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+/* Flexbox para alinhar os botões em linha */
+.busca {
+    display: flex;
+    gap: 15px; /* Espaço entre os botões */
+}
+
+/* Remove a linha de baixo padrão dos links */
+.busca a {
+    text-decoration: none;
+}
+
+/* Estilo do Botão QUADRADO com imagem */
+.busca button {
+    width: 90px;  /* Largura do quadrado */
+    height: 90px; /* Altura do quadrado */
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; /* Cantos arredondados suave */
+    
+    /* Flexbox interno para centralizar a imagem e o texto */
+    display: flex;
+    flex-direction: column; /* Imagem em cima, texto embaixo */
+    align-items: center;
+    justify-content: center;
+    
+    /* Espaçamento interno */
+    padding: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+
+    /* Estilo do Texto ORIGINAL dentro do botão */
+    font-family: Arial, sans-serif;
+    font-size: 11px; /* Texto pequeno para caber no quadrado */
+    font-weight: 600;
+    color: #333;
+    text-align: center;
+    line-height: 1.2;
+}
+
+/* Efeito ao passar o mouse */
+.busca button:hover {
+    border-color: #ce1219; /* Vermelho padrão farmácia */
+    background-color: #fffafa; /* Fundo levemente rosado */
+    transform: translateY(-3px); /* Levanta o botão */
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* Estilo da IMAGEM dentro do botão */
+.busca button img {
+    max-width: 40px;  /* Largura máxima da imagem */
+    max-height: 40px; /* Altura máxima da imagem */
+    margin-bottom: 8px; /* Espaço entre a imagem e o texto */
+    object-fit: contain; /* Garante que a imagem não distorça */
+    
+    /* Se a imagem não for PNG transparente, isso ajuda a misturar */
+    mix-blend-mode: multiply; 
+}
